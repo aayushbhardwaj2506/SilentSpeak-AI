@@ -62,6 +62,15 @@ npm run dev               # set VITE_API_BASE_URL if the backend is not on http:
 
 Open the page, allow camera access and start signing.
 
+**Checks:**
+
+```bash
+cd backend && pip install -r requirements-dev.txt && python -m pytest -q   # no keys or network needed
+cd frontend && npm run lint && npm run build
+```
+
+`backend/adk_smoke.py` is a manual check that calls Gemini through Google ADK; it needs `GOOGLE_API_KEY`.
+
 ## Status
 
 A working prototype for assistive communication. The gesture vocabulary is deliberately small and controlled; it is not a full sign-language translator.

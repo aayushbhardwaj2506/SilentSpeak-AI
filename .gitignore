@@ -43,3 +43,6 @@ client_secret.json
 # OS files
 .DS_Store
 Thumbs.db
+
+# Firebase deploy cache
+.firebase/
